@@ -1,0 +1,23 @@
+
+[
+    {
+        "nume": "Ana",
+        "varsta": 20,
+        "localitate": "Balti"
+    },
+    {
+        "nume": "Mihai",
+        "varsta": 22,
+        "localitate": "Chisinau"
+    },
+    {
+        "nume": "Elena",
+        "varsta": 19,
+        "localitate": "Orhei"
+    },
+    {
+        "nume": "Andrei",
+        "varsta": 21,
+        "localitate": "Cahul"
+    }
+]
